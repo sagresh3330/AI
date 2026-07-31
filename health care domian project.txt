@@ -1,0 +1,332 @@
+HEALTH CARE DOMIAN:-
+-manage patients users and doctors
+-hospital/clinic:-
+-doctors:-view history of patient\
+-nurses:-patient record vitals, patient medication, what duties
+-patient:[-book appointment, view reports, pay bills and check invoice
+-insurance company(payers):-
+-receive approval claims
+
+labs:-collect samples, upload reports
+pharmacies:-display medicine and manage stocks
+diagnostic centre:-perform Xray MRY Citi scan
+government health care system:-public health and vaccines
+these are the roles 
+ 
+what data does health care software manage?
+-patient data:-name ,age ,sex ,address, number id , proof 
+-doctors data:-name, speciality ,license ,schedule
+-clinical data:-diagnosis , prescriptions, lab reports and x-ray.
+-lab reports and x ray reports
+
+insurance data:-like policy number, coverage and claim history
+billing data:-services ,charges, discount taxes and payments,
+compliance data:-audit log , consent forms ,access history'
+
+
+health care application
+-app name                        and what it does
+-EHR(ELECTRONIC HEALTH RECORD):-      patient complete history kept digitally share between hospital             
+-EMR(ELECTRONICAL MEDICAL RECORD):-   Patient record use inside one hospital only
+-HMS(hospital management system:-     run the entire hospital, patient, doctor, billing, wards
+-LIS:-laboratory information system:- they can collect like samples test and reports(kind of s/w to collect sample ,test and sample reports)
+-RIS:-radiology information system:-   s/w for x-ray ,city scan,(picture achieving and communication system)
+-PACS picture archiving communication system):-STROES and use medical images 
+-pharmacy :-manages medicine stocks, prescription and dispensing
+-INSURANCE CLAIM SYSTEM:- insurance submits claim validation , and track claims
+-PATIENT PORTAL:- website or application for patient to see reports and bills and appointments
+-TELEMDEICINE APP:- online video consultancy
+
+health important terms
+terms                              explanation
+1-patient :-                        the sick person who receives treatment
+2-provider :-                       the doctor ,hospital or clinic giving treatment
+3-payer  :-                         the insurance company that pays the bill
+4-claim :-                          a bill send by the hospital to the insurance company
+5-encounter:-                      one visit of a patient to a doctor or hospital
+6-diagonsis:-                       the dieses confirmed by the doctor 
+7-prescription:-                   the list of medicine prescribed by data
+8-lab order:-                      a request for a blood/urine test 
+9-radiology order:-                 a request for xray, Citi scan, MRI
+10-medical history:-                past illness, surgeries ,allergies
+11-PHI(PROTECTED HEALTH INFO):-     
+12-ePHI(electronical """") 
+13-vitals:-                          bp,pulse,temp,SPO2
+
+example:-
+-patient feel chest pain
+-he visit hospital/clinic or doctor
+-that is his encounter and hospital is the provider
+-Dr ram check him , measure his vitals, and based on his medical history(EHR)
+-Based on EHR , leet example patient have high blood pressure gives him a prescription and also lab order
+-after the treatment ,hospital send a claim to star health (insurance compamy or the payer)
+-patient is suffering from allergy, so the allergy is stored in the record
+- 
+
+MODULE 3:-
+HEALTHCARE COMPLIANCE AND SECURITY(HIPPAA,PHI)
+IMP HIPPAA:-HEALTH INSURANCE PROTABILITY AND ACCOUNTABILTY ACT
+-it is a USA law that protect patient data every health care app purchasing most follow hippaa 
+-it is a global baseline
+KEY POINT:-
+IN INDIA IT IS DISHA
+IN EUROPE IT IS GDPR
+NOTE:-IF hippaa is violated then the company can be fined millions of dollars & responsible employess can go to prison
+AS A QA we protect the company every time and log a security defect.
+
+PHI AND EPHI:-PROTECT 
+-ANY information that can identify a patient
+EPHI:-the same thing in electronic form(database,spring,api,logs)
+patient full name , dob, Number, email, address, MRI ,medical record number, insurance id, diagnosis and prescription lab report 
+adhar and pan
+
+RESPONSBILTY AS QA IN PHI, SAMPLE PHI TEST SCENARIO
+
+MODULE 4:-HEALTH CARE STANDARDS:-
+-HL7
+-FHIR
+-DICOM
+-EDI-
+example :-A patient get treatment at Hospital A , tomorrow he visits hospital B 
+-hospital b must be read records from hospital A but hospital A uses 
+ CERNER and hospital B use APIC
+here cerner(A) and apic(B) 
+
+HOW TO DIFFERENCE SOFTWARE TALK?
+-System -A talks with System-B
+cerner -cerner
+cerner-epic
+epic-cerner
+epic -epic 
+
+
+
+08:15 29-05-2026
+-A patient gets treatments at hospital A 
+-tomorrow he visits hospitals B 
+-hospital B must have the recors of hospital A
+-but A uses cerner while B uses epic
+
+-HOW DO DIFFERENT SOFWTARE TALKS ON HEALTH CARE?
+ANS-with the healthcare standards they have a common language between system
+
+standards AND THEIR USED
+HL7---- used for patient data exchange between system-->integration testing EHR--LAB 
+FHIR(format)---modern API-based on health data (RESET+JSON)--->API testing of patient ,encounter
+DICOM-----medical images(X-ray, MRI ,CT)---testing PACS Images, upload, views
+EDI---(payers)-------insurance claim exchange
+ICD CODES-diagnosis code(validating diagnosis dropdown)
+CPT CODES----procedure codes for validating billing entries
+NPI------ validating provider billed on claim(provide 10 digits -ID)
+
+
+HL7 DETAILS:-
+-it is the oldest and widely used most healthcare messaging standards
+-when EHR send Lab order to LIS
+-it use a HL7 mgs with pipe | and caret^(symbol)
+role of QA:-
+-was HL7 generated correctly
+-is patient id correct
+-is order id unique
+-if lab system acknowledge
+-is lab sys is down
+
+FHIR:-it is the modern replacement for HL7
+-rest API PLUS JSON exactly like web API u already test
+-everything is a resource like patient, observations ,encounter ,medication request
+-
+
+DICOM:-
+-it is direct image(x-ray ,citi-scan)
+-every X-RAY, MRI is a .dcm file 
+-it contains the image and machine data information
+ex-.png , .jpeg ,.jpg ,.dcm
+-views open .dcm file
+-as a QA patient data inside DICOM matches EHR
+-large files like 15gb load acceptable
+-unauthorised users cant view or download
+-
+
+EDI:-
+-it is a format used for insurance claims
+-hospital  used for insurance claim
+-CODE
+-ICD--diseases/diagnosis----110--High BP,111-sugar
+-CPT->procedure/service---99213-office vist,1123-CT-Scan
+CPT-consultation
+NPI-name of provider
+end to end flow
+-doctors create lab order in EHR
+|
+HL7/FHIR
+|
+LIS receives order ,sample and result -LOINC code
+|
+-HL7/FHIR
+|
+-EHR UPDATES PATIENT RECORD
+|
+-PATIENT SEE REPORTS IN PORTAL(.DCM FILE)EX-X-RAY
+|
+-HOSPITAL GENERATES BILL BY EDI
+|
+-INSURANCE PAYS THE EDI AND UPDATES THE HOSPITAL BILL
+
+
+08:21 05-06-2026
+Patient ID     name    date    time stamp      issues
+101             A       5       8.40            chest pain
+.TATSTOOLS
+.
+.
+FHIR=["patient ID :,Name: A,date:5,time stamp:8.40,issues:chest pain]
+
+10:04 08-06-2026
+END TO END PROJECT FLOW(MEDIASSIT AI):-
+======================================
+PROJECT NAME:-MEDIASSIT AI 
+-INTELLIGENT HEALTH CARE PATIENT CARE AND CLAIM MANAGEMENT PLATFORM
+-PATIENT-->PATIENT PORTAL/WEB/MOBILE-->REGISTRATION-->APPOINTMENT BOOKING-->DOCTOR CONSULTATION--->
+LAB/RADIOLOGY ORDERS--->RESULT GENERATED -->PRESCRIPTION CREATED--->PHARMACY FULFILLMENT-->BBILLING-->
+INSURANCE CLAIM --->CLAIM APPROVAL /REJECTION--->PATIENT REPORT ACCESS
+
+PATIENT JOURNEY STEP BY STEP:-
+1-PATIENT REGISTRATION
+PATIENT CREATES AN ACCOUNT(NAME,AGE,SEX,EMAIL,PHONE,ADDRESS AND INSURANCE ID)
+-POST/REGISTER
+-GET/PATIENT (ID)
+-PUT/PATIENT(ID)
+QA VALIDATION:-
+-MADATORY FIELD VALIDATION
+-DUPLICATE REGISTRATION
+-INVALID EMAIL
+-INVALID PHONE NUMBER 
+-API VALIDATION
+-DATA BASE VALIDATION
+
+2-APPOINTEMENT BOOKING
+PATIENT SELECTS
+-DOCTORS
+-DEPARTMWNT
+-DATE
+-TIME SLOTS
+POST/APPOINTMENT
+GET/APPOINTMENT
+QA ROLE:-DOUBLE BOOKING PREVEBTIONS
+CANCELATION
+RISK
+
+3-DOCTOR CONSULTATION:-
+-PATIENT HISTORY
+-DOCTOR ACCESS PATIENT HISTROY
+-DOCTOR CREATES -DIAGNOSIS ,NOTES ,TREATMENT PLANS
+-APIS:-GET/PATIENT EHR DATA(EHR ID)
+POST-NEW CONSULTATION/(ID)
+GET/CONSULTATION(ID)
+QA CHECKS :-DOCTOR AUTHORISATION
+-PATIENT AUTHORISATION
+-MEDICAL NODES SAFE CORRECTLY
+
+
+4-LAB/radiology ORDERS:-
+DOCTORS ORDER
+BLOOD TEST
+URINE TEST
+ECG
+MRI
+CT SCAN
+FLOW:-DOCTORS-->lab orders-->lab system-->result generated
+QA VALIDATION:-
+-ORDER CREATION
+-STATUS UPDATE
+-RESULT ATTACHMENT
+RADIOLOGY ORDER:-
+DOCTOR REQUEST FOR MRI, CT SCAN ,X-RAY 
+THIS FLOW IS KNOWN AS INTEGRATION FLOW
+IE HOSPITAL-->RIS SYSTEM(RADIOLOGY INFORMATION SYSTEM)--PACS SYSTEM(PICTURE ARCHIVING COMMUNICATION SYSTEM(DICOM)-->DICOM IMAGES
+QA CHECKS-
+-DICOM UPLOAD 
+-IMAGE RETRIVE
+-REPORT GENERATION
+
+
+5-PRECRIPTION MANAGEMENT:-
+-DOCTOR PRESCRIBES MEDICINE
+-MEDICINE,DOSAGES,FREQUENCY,DURATION
+QA CHECKS:-
+-DUPLICATE MEDICCINE
+-WRONG DOSES
+-PRESRIPTION DOWNLOAD
+
+
+6-PHARMACY PROCESSING:-
+-FLOW:-PRESCRPITION -->PHARMACY-->MEDICINE DISPENSED---
+-QA CHECKSS:-
+-STOCK VALIDATION
+-EXPIRED MEDICINE VALIDATION
+-INVOICE GENERATION
+-
+
+
+7-BILLING:-
+-HOSPITAL CHARGES GENERATED
+-FLOW:-CONSULTATION FEES,LAB CHARGES, RADIOLOGY CHARGES ,MEDICINE CHARGES,HOSPITALITY CHARGES
+QA CHECKS:-
+-TAX CALCULATION
+-DISCOUNT
+-PAYMENT GATEWAY VALIDATION
+-
+8-INSURANCE CLAIM PROCESS:-
+-BILLING ->INSURANCE CLAIM-->CLAIM VALIDATION-->APPROVAL/REJECTION
+QA CHECKS:-
+-CLAIM AMOUNT VALIDATION
+-DUPLICATE CLAIMS
+-PARTIAL APPROVAL
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
