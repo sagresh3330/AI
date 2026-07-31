@@ -1,0 +1,276 @@
+ 21-07-2026
+INTRODUCTION TO AI :-
+HOW WE WILL IMPLEMENT AI IN DAILY TO DAILY TESTING:-
+-ML IS THE POWER SOURCE OF AI
+-ML-STATSTOOLS--ANALYSIS PREDICTION STATISICS AND VISUALIXATION
+
+DATA:-
+-DATA TRAINED(DATA CLEANING,INJECTION)-DATA ENGINEERING(TO TRAINED THE DATA)
+-DATA ANALYSIS:-IT IS THE SUBSET OF DATA ENGINERRING.
+-STORED THE DATA IN SQL,MONGO DB
+-DATA ANALYSIS:-HUGE DATA -- STATTISTIC--PROBABILITY---ALGORITHM---TRAINED
+
+10-
+2001-35DEGREE-500ML
+2002--36--520ML-----------EXAMPLE OF DATA SCIENCE
+2003-31---4600ML
+2026-46DEGRES--
+
+DE,DA,DS IS THE SUBSET OF MACHILE LEARNING(HERE DE REFERS TO DATA ENGINERRING, DA-DATA ANALYSIS,DS IDATA SCIENCE)
+ML CAN TRAINED THE DATA HIMSLEF
+
+-DEEP LEARNING IS THE SUBSET OF MACHINE LEARNING
+-it is the mimic of human brain(neural network)
+-mainly used for life science project
+-DL-- ANN---ML MODEL
+   --CNN-COMPUTER VISION---IMAGE,VIDEO AND AUDIO
+   --RNN--TEXT SERIES AND TIME SERIES
+-TEST--NLP--NN--MODEL(DEEPL LEARNING)--CNN--RNN-ANN
+
+MODELSS ARE OF TWO TYPES:-
+-DISCRINATIVE-(TASK PERFORM(CLASSIFICATION AND PREDICATION)
+-GENERATIVE-(GENRATING THE NEW CONTEXT BASED ON TRAINED DATA)
+
+
+ what do u mean by AI?
+-AI builds application that can performs its own task without human interactions.
+
+-GANRATIVE AI ARE OF TWO TYPES:-
+-LLM-TEXT (RNN)
+-LIM-IMAGE,AUDIO,VIDEO
+
+OPEN AI:-GPT
+-META-LL2MA
+-GOOGLE--GEMINI,GEMA
+-ANTROPIC-CLUDE
+
+-THESE ARE KNOWN AS THE FOUNATION MODEL OR PRE TRINED MODEL
++
+-DOMIAN CASES TRAINED USED-
++
+FINE TUNING(QOLARA,LORA)
+
+EVPOLUTION OF AI:-
+1950-BRITISH MATH-ALAN TURING
+
+1956-JOHN MCCARTHY--AI DOCUMENT(THAT 
+
+1974-1908--AI WINTER--SMALL MEMORY DOING DATA COLLECTION
+2ND AI WINTERB-1990
+IBM DEEP BLUE-1997(GARRY KAPORV)
+1997--DEEP BLUE--
+2006-DL GEOFFERY HINTON --NN(THE FATHER OF AI)
+2011-IBM WATSON 
+2017-GOOGLE--SELF NLP(ACTUALL PROCESS STARTED FROM HERE
+2018--LLM --OPEN AI--GPT1.O
+2022 NPV GPT LLM
+MODEL-HUGE DATA--USER QJUESTION---GENEARTIVE MODEL
+2023-END --GEMINI
+
+
+Sagaresh-prusty	2021(B.tech)		4.4 YEARS	company name-Bytes Techno-lab	Ahmedabad
+10:30 22-07-2026 
+
+MACHINE LEARNING :-
+-IT IS THE BRANCH OF AI WHICH A COMPUTER LEARN PATERNS FROM DATA AND USE THOSE PATTERN TO MEET PPREDICTIONS AND DECISION
+- 
+HUGE DATA :-ST,PRO,ALOG,PATTERN,PREDICTION 
+DATA SET:-IS A COLLECTION OF SET USED TO TRAIN FOR THE MEACHINE LEARNING MODEL.
+FEATURES:-IT IS A MAJORABLE PROPERTY OR INPUT USED BY MACHINE LEAARNING MODEL LIKE AGE,SALARY , CREDIT SCORE
+TWO TYPES OF FEATURES:-DEPENDENT AND INDEPENDENT 
+INDEPENDENT FEATURES :-IT IS AN INPUT VARIABLE USED TO PREDICT THE OUTPUT
+
+LABELLED DATA:-
+-COINTAINS BOTH INPUT INFORAMTION AND CORRECT OUTPUT AND CORRECT DATA
+
+UNLABELLED DATA:-
+-COINTAINS INPUT INFORMATION BUT DOESN'T CONTAINS NON OUTOUT
+
+TERMIOLOGY MODEL:-
+-MODEL IS THE LEARNT MATHEMATICAL REPRESNTATION CREATED AFTER TRAINING AND ALGORITHM DATA 
+-MACHINE LEARNING CREATES THE ALGORITHIM HISTORICAL DATA BETWEEN DATA AND DATA 
+
+ALGORITHM:-
+-IT IS A METHOD USED TO LEARN THE PATTERN FROM DATA
+
+TRAINING:-
+-IT IS THE PROCESS IN WHICH THE ALGORITHIM STUDIES HISTORICAL DATA AND LEARNED THE PATTERN(EX- A FATHER AND SON RELATIONSHIP)
+
+PREDICTION:-
+-IT IS AN OUTPUT PRODUCED BY TRAIN MODEL FOR NEW DATA
+
+TYPES OF MACHINE LEARNING
+-3TYPES
+-SUPERVISED
+-UNSUPERVISED
+-REINFORCEMENT
+
+SUPERVISED:-
+SIZE     NO OF ROOMS     SCORE OF PRICE
+1000     6               40L
+1500     8               65L
+2000     10              90L
+THIS EXAMPPLE IS KNOWN AS LABLED DATA
+-ITS DEPEND UPON HISTORICAL AND LABEL DATA
+-SUPERVISED LEARNING IS A ML TECHNIC IN WHICH MODEL LEARNS FROM THE LABEL DATA
+
+REGRSSION:-IT IS USED WHEN THE OUTPUT VALUES IS CONTINIUOS OR NUMERICAL , CONTINIOUS INCREASE OR CONTINIOUS DECREASE
+(LINEAR REGRESSION,SIMPLE LINEAR REGRESSION, MULTIPLE LINEAR REGRESSION , POLYNOMIAL REGRESSION, RIDGE , LASSO, ELASTICS NET, DECISION TREE REGRESSION, RANDOM FOREST, 
+ADABOOT,CATBOST)
+CLASSIFICATION:-IT IS USED WHEN THR OUTPUT BELONG TO A FIXED CATEGORY OR CLASS.
+-LOGICTIC REGESSION, DECISION TREE CLASSIFIER. RANDOM FOREST CLASSIFIER,K-NEAREST,XGBOOST)
+DEPEND UPON SPECIFIC CATEGORIES
+TWO TYPES:-BINARY CLASSIFICATION AND MULTICLASS CLASSIFICATION
+BINARY :-CONTAINS ONLY TWO POSSIBLE OUTPUT CLASSES
+MULTICLASS :-CONTAINS MORE THAN TWO POSSIBLE OUTPUT CLASSES 
+
+
+
+STUDY     ATTENDANCE     RESULT
+ 7        90%            PASS
+ 2        30%            FAIL
+                         MAY BE PASS
+                         MAY BE FAIL
+
+ML:-
+   DATA SET
+           LABEL DATA
+                 MODEL------ALGORITHIM---DATA TRAINED-----PREDICTION
+LABEL UP DATA---DEPEND FEATURE
+10:21 23-07-2026
+2-UNSUPERVISED MODEL:-
+-IT IS USED WHEN THE DATA SET DOESNT CONTAIN A NON OUTPUT OR TARGET FEATURES
+-THE MODEL RECIEVE ONLY INPUT DATA AND TRIES TO DISCOVER HIDDEN PATTERN OR SIMILARITIES BUT
+DOESN'T HAVE CORRECT OUTPUT.
+-THERE IS NO DEPENDENT FEATURES 
+-DATA GENERALLY UNLABELLED 
+-MODEL DOESNT DIRECTLTY PREDICT THE NON OUTPUT
+-
+
+WHAT IS CLUSTERING?
+-UNSUPERVISED MODEL MOST IMP
+-GROUPING CONCEPT IS KNOWN AS CLUSTERING IN ML
+-IT IS A UNSUPERVISED ML LEARNING TECHNIQUE THAT GROUPS SIMILAR DATA POINT TOGETHER WITHOUT USING LABEEL DATA 
+-IN SUPERVISED LEARNING THE MODEL IS TRAINED WITH CORRECT ANS/O/P(LABEL DATA)
+-IN UNSUPERVISED LEARNING THERE IS NO LABELS SO THE ALGORITHM DISCOVERS HIDDEN PATTERNS OR GROUPS ON ITS OWN.
+
+TYPES OF CLUSTREING ALGORITHMS:-
+-K-MEANS 
+-HIERACHICAL
+-DBSCAN
+-GAUSSIAN MIXTURE MODEL
+
+3-REINFORCEMENT LEARNING:-
+-IT IS A TECHNIQUE IN WHICH AN AGENT LEARNS BY INTERACTING WITH AN ENVIRONMENT.
+
+
+DEEP LEARNING:-
+-AI-->ML-->DL(DEEP LEARNING -MIMIC OF HUMAN BRAIN)
+-SUBSET OF ML AND IT WILL BE MIMIC OF HUMAN BRAIN
+-THE MODEL WHICH INTEARCT WITH HUMAN AND ML IS KNOWN AS OCR
+-DATA TRANSFERD BY NEURAL NETWORK  UNDERSTAND BY OCR 
+-IT USES NEURAL NETWORK CONTAINING MULTIPLR LAYERS TO LEARN COMPLEX PATTERN FROM DATA
+-THESE NETWORKS ARE CALLED DEEP NEURAL NETWORKS BEACUSE THEY CONTAINS SEVERAL PROCESSING LAYERS B/N THE INPUT AND OUTPUT.
+-DL IS A ML TECNIQUE THAT USES MULTI LAYER NEURAL NETWORKS TO LEARN COMPLEX PATTERN FROM LARGE AMOUNT OF DATA 
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 
+ 24-07-2026
+what is neural network?
+-collection of connected artificial neurons arranged in different different layers 
+-3types of layers:-
+-input layer (who receive the data)
+-hidden layers(process the information and learn the patterns
+-output layer(produce the final result)
+(input layer--->hidden layer1--->hidden layer 2---->output layer(NN)
+
+-the word deep in deep learning refers to the presence of hidden multiple layers.
+there are 3types of neural network in deep learning:-
+-ANN-artificial neural network
+-CNN-convolutional neural network
+-RNN-recurrent neural network
+
+ANN:-
+-it is a basic type of neural network
+-it is a backbone of neural network
+-it is mostly used in structured or tabular data
+-ann can solve classification ,regression and clustering
+
+
+CNN:-
+-used for image and video process related task
+-image classification means identify the main category of image like face recognition and hand recognition
+-object detection performing the 2 task:-identifies the object and locate the object
+-based on edge, curves, colour and shapes textures object part and compete object(R-CNN , MASK-RCNN YOLO,DETECTRON2)
+-image segmentation divide an image into meaningful     regions 
+-it provides more detail information about the image 
+
+what is computer vision?
+-it is a field of AI  that helps machines understand the visual information
+-computer vision system works with image videos camera feeds medical scans satellite images
+-ex-face unlock , cctv monitoring , attendance system , manufacturing defect detection , medical diagnosis
+number plate recognization
+-
+
+RNN:-
+-designed to process the sequential data(data in which the order of information is important)
+-example-sentence , speech , stock -rise , weather records , sales history ,sensor reading , time series data
+-NOTE-
+RNN uses information from previous steps while processing the current steps
+
+31-07-2026:- 
+-transformer and BERT:-
+-its a advance  part of deep learning 
+-transformer are advance deep learning architecture mainly designed to process sequential information(attention mechanism)
+-transformer can process different parts of sequence more efficiently using an important mechanism calle3d attention.
+
+WHAT IS ATTENTION MECHANISM?
+-IT HELPS THE MODEL identify which words or input element are most important for understanding the correct context
+
+ADVATAGES OF TRANSFORMER:-
+-better handling of long sequence
+-faster parallel processing
+-strong context understanding
+-effective for long scale training
+-useful for both language and vision application.
+
+TRANSFORMER APLLICATION:-
+-chat bots, generative AI , tax summarisation , language translation , question and answering , code generation , image generation,
+speech processing.
+-DOENS'T SENTIMENT ANALYSIS
+
+BERT:-
+-it is a bidirectional encoder representation from transformer 
+-was introduced b y google researcher 
+-bert reads the text in both directions which helps it understand the complete context of sentence
+-
+APPLICATIONS OF BERTS:-
+-text analysis 
+-sentiment analysis 
+-long question answering and intend identification.
+-bert uses context to understand that the world "bank" have two different meaning in the sentence.
+
+-tensarfow-google--ML/DL--open sources
+-pytorch--Meta
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
