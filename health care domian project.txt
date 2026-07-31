@@ -6,6 +6,7 @@ HEALTH CARE DOMIAN:-
 -patient:[-book appointment, view reports, pay bills and check invoice
 -insurance company(payers):-
 -receive approval claims
+padha chalichi na piley"
 
 labs:-collect samples, upload reports
 pharmacies:-display medicine and manage stocks
